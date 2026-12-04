@@ -88,3 +88,5 @@ Netlify deployed the production ZIP with the site root, assets, licenses and sec
 ## GitHub publication
 
 Published the application, engine, tests, assets, build scripts, example and documentation to [aman200-cmd/DigitShield](https://github.com/aman200-cmd/DigitShield) on the public main branch through the signed-in GitHub website. All 61 local automated tests passed. Downloaded the source archive at commit `58959c7` and compared it with the working copy. All 62 tracked files matched byte for byte.
+
+Netlify confirmed that the owner has claimed the site. Switched this site's visitor access to Public, opened the live laboratory, and added its address to the GitHub About section and README.

@@ -1,5 +1,7 @@
 # DigitShield checksum laboratory
 
+[Open the live DigitShield lab](https://incandescent-bunny-e604ff.netlify.app/)
+
 On Windows, double-click **Start DigitShield.cmd** in this folder. It starts the preview on your computer and opens `http://127.0.0.1:5201/`. Keep the launcher window open during the demo. If the preview is already running, use the same address in your existing browser tab. The launcher uses Node.js and npm. For a terminal launch with an existing build, run `npm start`.
 
 For a demo without a server, run `npm run build:offline` after installing the dependencies. Double-click `dist/DigitShield.html` to open the complete lab locally. The file embeds its fonts, 3D scene and calculation worker. Run `node qa/offline.mjs` to check this build in Chrome with networking disabled.
