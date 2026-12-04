@@ -84,3 +84,7 @@ Fixed a validator form bug that applied the previous algorithm's optional length
 The production and offline builds succeeded. All 61 Node tests passed with zero failures or skips. The production Chrome suite and both offline Chrome suites passed. The production suite observed no off-origin requests or form submissions and exercised both WebGL fallback paths.
 
 Netlify deployed the production ZIP with the site root, assets, licenses and security headers. Opened https://incandescent-bunny-e604ff.netlify.app/ as a visitor, passed the temporary visitor gate, and verified the validator and EAN-13 missed-swap demonstration. The total changed from 10 to 20, and both remainders were zero. Netlify gives unclaimed previews a one-hour lifetime. Claiming the site in its owner's account is pending. GitHub denied this connection permission to create the first file in the repository. The Sites source host failed DNS resolution from the publisher. Neither route produced a confirmed live deployment.
+
+## GitHub publication
+
+Published the application, engine, tests, assets, build scripts, example and documentation to [aman200-cmd/DigitShield](https://github.com/aman200-cmd/DigitShield) on the public main branch through the signed-in GitHub website. All 61 local automated tests passed. Downloaded the source archive at commit `58959c7` and compared it with the working copy. All 62 tracked files matched byte for byte.
