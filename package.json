@@ -1,0 +1,26 @@
+{
+  "name": "digitshield-engine",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "vite preview --host 127.0.0.1 --port 5201 --strictPort",
+    "test": "node --test",
+    "dev": "vite",
+    "build": "vite build",
+    "build:offline": "node scripts/build-offline.mjs",
+    "preview": "vite preview",
+    "test:browser": "node qa/browser.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/space-grotesk": "^5.3.0",
+    "@fontsource-variable/unbounded": "^5.3.0",
+    "@fontsource/space-mono": "^5.3.0",
+    "@fontsource/vt323": "^5.3.0",
+    "gsap": "^3.15.1",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.65.2",
+    "vite": "^7.3.8"
+  }
+}
